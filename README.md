@@ -26,7 +26,7 @@ Use conda to install the required environment. To avoid problems, it is recommen
 
 
 ```bash
-conda env create -f environment.yml
+conda env create -f environment.yaml
 conda activate openvox
 ```
 
